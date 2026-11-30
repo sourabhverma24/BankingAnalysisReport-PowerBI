@@ -1,2 +1,1 @@
-# BankingAnalysisReport-PowerBI
-The Banking Analysis Report is a Power BI project designed to analyze banking activities across customer accounts, transactions, channels, and risk-related metrics. The report provides an overview of transaction and customer performance, account balances, transaction statuses, channel performance, and trends over time.
+<img width="1619" height="875" alt="Screenshot 2026-11-30 132210" src="https://github.com/user-attachments/assets/08666eb8-bfb1-4ca4-94df-1275c7b7caf9" />
